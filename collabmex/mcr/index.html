@@ -409,12 +409,14 @@
 <select id="aeDropdown" class="ae-select">
   <option value="">-- Selecciona tu nombre --</option>
   <option value="jacob">Rafael Villavicencio</option>
+  <option value="jhon">Jhonatan Garcia</option>
   <option value="andres">Ariel Cespedes</option>
+  
 </select>
 
 <!-- Jacob Toala (2/admin22) -->
 <div id="credencial-jacob" class="credencial-info">
-  <h4>Rafael Villavicencio/Carlos Cintrón/Genny Baron/Edgar Arana</h4>
+  <h4>Rafael Villavicencio</h4>
   <div class="credencial-usuarios">
     <div class="user-row">
       <span class="user-type">Agente:</span>
@@ -447,9 +449,42 @@
   </div>
 </div>
 
+<div id="credencial-jhon" class="credencial-info">
+  <h4>Jhonatan Garcia</h4>
+  <div class="credencial-usuarios">
+    <div class="user-row">
+      <span class="user-type">Agente:</span>
+      <span class="correo">agent_jhon@ccbcamp0241.wbx.ai</span>
+      <button class="copy-btn-inline" onclick="copiarCampo('agent_jhon@ccbcamp0241.wbx.ai', this)">Copiar</button>
+      <span class="inline-copied-msg">¡Copiado!</span>
+      <a href="https://desktop.wxcc-us1.cisco.com/" target="_blank" class="portal-link">Portal Agente</a>
+    </div>
+    <div class="user-row">
+      <span class="user-type">Supervisor:</span>
+      <span class="correo">supervisor_jhon@ccbcamp0241.wbx.ai</span>
+      <button class="copy-btn-inline" onclick="copiarCampo('supervisor_jhon@ccbcamp0241.wbx.ai', this)">Copiar</button>
+      <span class="inline-copied-msg">¡Copiado!</span>
+      <a href="https://desktop.wxcc-us1.cisco.com/" target="_blank" class="portal-link">Portal Supervisor</a>
+    </div>
+    <!--    <div class="user-row">
+      <span class="user-type">Admin read-only:</span>
+      <span class="correo">admin23@ccbcamp0241.wbx.ai</span>
+      <button class="copy-btn-inline" onclick="copiarCampo('admin23@ccbcamp0241.wbx.ai', this)">Copiar</button>
+      <span class="inline-copied-msg">¡Copiado!</span>
+      <a href="https://admin.webex.com/" target="_blank" class="portal-link">Portal Admin</a>
+    </div>-->
+  </div>
+  <div class="pass-row">
+    <span class="pass-label">Contraseña:</span>
+    <span class="password" id="pass-jhon">******</span>
+    <button class="show-hide-btn" onclick="togglePass('pass-jhon', this, 'dCloud!1jg')">Mostrar</button>
+    <button class="copy-btn-inline" onclick="copiarCampo('dCloud!1jg', this)">Copiar</button>
+    <span class="inline-copied-msg">¡Copiado!</span>
+  </div>
+</div>
 <!-- Andres Corral (3/admin23) -->
 <div id="credencial-andres" class="credencial-info">
-  <h4>Juan Pablo/Ariel Cespedes/Fernando Higuera</h4>
+  <h4>Ariel Cespedes</h4>
   <div class="credencial-usuarios">
     <div class="user-row">
       <span class="user-type">Agente:</span>
@@ -482,6 +517,7 @@
   </div>
 </div>
 
+<!-- Andres Corral (3/admin23) -->
 
 
 </div>
@@ -536,7 +572,7 @@
 
   <script>
     document.getElementById('aeDropdown').addEventListener('change', function() {
-      var aelist = ['jacob','andres','luz','jesus','jorge'];
+      var aelist = ['jacob','jhon','andres'];
       aelist.forEach(function(ae){
         var el = document.getElementById('credencial-'+ae);
         if (el) el.style.display = 'none';
